@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: wikipedia-multihop-question-answering-agent
+message: "Multi-hop QA agent benchmark measuring accuracy compounding across hop depth."
+authors:
+  - family-names: "Keshetti"
+    given-names: "Nikhil"
+date-released: "2024-12-09"
+version: "0.5.0"
+license: "MIT"
+url: "https://github.com/Keshetti-Nikhil/wikipedia-multihop-question-answering-agent"
